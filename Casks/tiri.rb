@@ -1,6 +1,6 @@
 cask "tiri" do
-  version "0.5.0"
-  sha256 "b9ce2b69920c4fc8a65930637f79cda2ca6a8e569c94e85af94b2a443ba55f5a"
+  version "0.6.0"
+  sha256 "d714956def23b1c23f01645d1b48c28ae5a69d671483f50fea5f2dcdf210487c"
 
   url "https://tiri.build/download/Tiri-#{version}.dmg"
   name "Tiri"
